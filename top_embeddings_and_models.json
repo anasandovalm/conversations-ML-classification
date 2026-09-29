@@ -1,0 +1,12 @@
+{
+  "top_embeddings": [
+    "original_1024",
+    "var85_1024",
+    "var80_1536"
+  ],
+  "top_models": [
+    "LR",
+    "LR",
+    "LR"
+  ]
+}
